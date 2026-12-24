@@ -2,6 +2,8 @@
 
 from pathlib import Path
 
+"""The pitch text."""
+
 ENTRY = """Typosquat Watch. I poll the PyPI and npm new-package feeds and alert a maintainer within the hour when a fresh upload mimics their package name, with the fake install command they can report.
 Price: $9 a month per watched package
 The Investor, 63 out of 100 so far: What does the alert say when a lookalike name is a coincidence rather than an attack, and who clears it?
